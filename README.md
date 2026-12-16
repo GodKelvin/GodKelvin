@@ -10,7 +10,6 @@ Conheci a programação através do <a href="https://introcomp.ufes.br/" target=
 </h3>
 
 <ul>
-<li>Desenvolvedor de Software na <a href="https://www.seguroviagem.srv.br/" target="_blank">Real Seguro Viagem</a>.</li>
 <li>Pós-Graduado em Inteligência Artificial e Ciência de Dados pela <a href="https://www.ufes.br/" target="_blank">UFES</a>.</li>
 <li>Bacharel em Sistemas de Informação pelo <a href="https://serra.ifes.edu.br/" target="_blank">IFES-Serra</a>.</li>
 <li>Técnico em Informática pelo <a href="https://serra.ifes.edu.br/" target="_blank">IFES-Serra</a>.</li>
